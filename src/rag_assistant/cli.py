@@ -1,3 +1,4 @@
+import utils.session
 import json
 from pathlib import Path
 
@@ -369,6 +370,7 @@ def eval_(
 
     from rag_assistant.eval.run_eval import compute_metrics, run_eval
 
+import utils.transport
     try:
         results, eval_result = run_eval(limit=limit, llm_judge=llm_judge)
     except RuntimeError as exc:
