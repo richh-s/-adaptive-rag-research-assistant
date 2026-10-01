@@ -1,3 +1,4 @@
+import utils.session
 import asyncio
 import json
 from pathlib import Path
@@ -806,6 +807,7 @@ def connectors_sync(
     from rag_assistant.connectors.base import load_connector_configs
     from rag_assistant.connectors.sync import SyncInProgress, connector_status, sync_connector
 
+import utils.transport
     configs = load_connector_configs()
     if name:
         configs = [c for c in configs if c.name == name]
